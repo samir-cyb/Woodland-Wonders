@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Panel | Artisan Woodcraft</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="auth-container">
+    <div class="auth-form">
+        <h2>Admin Login</h2>
+        <form id="admin-login-form">
+            <div class="form-group">
+                <label for="admin-email">Email Address</label>
+                <input type="email" id="admin-email" class="form-control" required>
+            </div>
+            <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input type="password" id="admin-password" class="form-control" required>
+            </div>
+            <button type="submit" class="btn">Login</button>
+        </form>
+        <div class="auth-toggle">
+            <p>Don't have an account? <a href="#" id="show-signup">Sign up</a></p>
+        </div>
+    </div>
+
+    <!-- Admin Dashboard (hidden until login) -->
+    <div id="admin-dashboard" style="display: none; width: 100%;">
+        <!-- Admin Header -->
+        <header class="admin-header wood-bg">
+            <div class="container">
+                <div class="admin-nav">
+                    <a href="index.html" class="logo">
+                        <i class="fas fa-tree"></i>
+                        Artisan Woodcraft Admin
+                    </a>
+                    <div>
+                        <span>Welcome, Admin</span>
+                        <button class="btn btn-outline" id="admin-logout" style="margin-left: 1rem;">Logout</button>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Admin Content -->
+        <main class="admin-content">
+            <div class="container">
+                <!-- Products Management -->
+                <section class="admin-section">
+                    <h2>Product Management</h2>
+                    <button class="btn" id="add-product-btn">Add New Product</button>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Category</th>
+                                <th>Price</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Classic Wooden Dining Table</td>
+                                <td>Tables</td>
+                                <td>$1,200.00</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Comfortable Wooden Chair</td>
+                                <td>Chairs</td>
+                                <td>$350.00</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Elegant Wooden Cabinet</td>
+                                <td>Cabinets</td>
+                                <td>$850.00</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Services Management -->
+                <section class="admin-section">
+                    <h2>Services Management</h2>
+                    <button class="btn" id="add-service-btn">Add New Service</button>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Description</th>
+                                <th>Status</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>Custom Furniture</td>
+                                <td>We design and build custom furniture...</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Furniture Restoration</td>
+                                <td>Breath new life into your cherished...</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>3</td>
+                                <td>Design Consultation</td>
+                                <td>Not sure what would work best...</td>
+                                <td>Active</td>
+                                <td>
+                                    <button class="action-btn btn-edit">Edit</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <!-- Contact Messages -->
+                <section class="admin-section">
+                    <h2>Contact Messages</h2>
+                    <table class="admin-table">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Subject</th>
+                                <th>Date</th>
+                                <th>Actions</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>1</td>
+                                <td>John Smith</td>
+                                <td>john@example.com</td>
+                                <td>Custom Furniture Inquiry</td>
+                                <td>2023-06-15</td>
+                                <td>
+                                    <button class="action-btn btn-edit">View</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td>2</td>
+                                <td>Jane Doe</td>
+                                <td>jane@example.com</td>
+                                <td>Restoration Services</td>
+                                <td>2023-06-14</td>
+                                <td>
+                                    <button class="action-btn btn-edit">View</button>
+                                    <button class="action-btn btn-delete">Delete</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Add/Edit Product Modal -->
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <span class="close-modal" id="close-product-modal">&times;</span>
+            <h2 class="modal-title" id="product-modal-title">Add New Product</h2>
+            <form id="product-form">
+                <div class="form-group">
+                    <label for="product-name">Product Name</label>
+                    <input type="text" id="product-name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-category">Category</label>
+                    <select id="product-category" class="form-control" required>
+                        <option value="">Select Category</option>
+                        <option value="tables">Tables</option>
+                        <option value="chairs">Chairs</option>
+                        <option value="cabinets">Cabinets</option>
+                        <option value="beds">Beds</option>
+                        <option value="shelves">Shelves</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="product-price">Price</label>
+                    <input type="number" id="product-price" class="form-control" step="0.01" required>
+                </div>
+                <div class="form-group">
+                    <label for="product-description">Description</label>
+                    <textarea id="product-description" class="form-control" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="product-images">Product Images</label>
+                    <input type="file" id="product-images" class="form-control" multiple accept="image/*">
+                </div>
+                <button type="submit" class="btn">Save Product</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+</html>

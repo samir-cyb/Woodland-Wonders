@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | Artisan Woodcraft</title>
+    <meta name="description" content="Browse our collection of premium wooden furniture. Tables, chairs, cabinets, and more crafted with precision and care.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="wood-bg">
+        <nav>
+            <a href="index.html" class="logo">
+                <i class="fas fa-tree"></i>
+                Artisan Woodcraft
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="admin.html">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="page-transition">
+        <!-- Products Header -->
+        <section class="products-header parallax">
+            <div class="container">
+                <h1>Our Product Collection</h1>
+                <p>Discover our range of handcrafted wooden furniture, each piece telling a story of quality and craftsmanship.</p>
+            </div>
+        </section>
+
+        <!-- Filter Section -->
+        <section class="filter-section">
+            <div class="container">
+                <div class="filter-container">
+                    <div class="search-box">
+                        <i class="fas fa-search"></i>
+                        <input type="text" id="product-search" placeholder="Search products...">
+                    </div>
+                    <div class="filter-options">
+                        <select id="category-filter" class="filter-select">
+                            <option value="all">All Categories</option>
+                            <option value="tables">Tables</option>
+                            <option value="chairs">Chairs</option>
+                            <option value="cabinets">Cabinets</option>
+                            <option value="beds">Beds</option>
+                            <option value="shelves">Shelves</option>
+                        </select>
+                        <select id="price-filter" class="filter-select">
+                            <option value="all">All Prices</option>
+                            <option value="0-300">$0 - $300</option>
+                            <option value="300-600">$300 - $600</option>
+                            <option value="600-1000">$600 - $1000</option>
+                            <option value="1000-9999">$1000+</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Products Grid -->
+        <section class="products-section">
+            <div class="container">
+                <div class="products-grid">
+                    <!-- Product 1 -->
+                    <div class="product-grid-card card-3d" data-id="1" data-category="tables" data-dimensions="180x90x75cm" data-material="Solid Oak" data-weight="45kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M50,50 L250,50 L250,150 L50,150 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M75,75 L225,75 L225,125 L75,125 Z' fill='%23A0522D'/><circle cx='150' cy='100' r='5' fill='%23D2691E'/></svg>" alt="Classic Wooden Table">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>Classic Wooden Dining Table</h3>
+                            <p>Handcrafted from solid oak with a natural finish. Seats up to 8 people comfortably.</p>
+                            <div class="product-grid-price">$1,200.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 2 -->
+                    <div class="product-grid-card card-3d" data-id="2" data-category="chairs" data-dimensions="45x50x85cm" data-material="Walnut" data-weight="8kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M75,75 L225,75 L225,150 L75,150 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M90,90 L210,90 L210,135 L90,135 Z' fill='%23A0522D'/><circle cx='150' cy='112' r='5' fill='%23D2691E'/></svg>" alt="Comfortable Wooden Chair">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>Comfortable Wooden Chair</h3>
+                            <p>Ergonomic design with cushioned seat and backrest for maximum comfort.</p>
+                            <div class="product-grid-price">$350.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 3 -->
+                    <div class="product-grid-card card-3d" data-id="3" data-category="cabinets" data-dimensions="120x40x180cm" data-material="Mahogany" data-weight="35kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M100,50 L200,50 L200,175 L100,175 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M115,65 L185,65 L185,160 L115,160 Z' fill='%23A0522D'/><rect x='130' y='100' width='40' height='40' fill='%23D2691E'/></svg>" alt="Elegant Wooden Cabinet">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>Elegant Wooden Cabinet</h3>
+                            <p>Storage solution with adjustable shelves and smooth-gliding drawers.</p>
+                            <div class="product-grid-price">$850.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 4 -->
+                    <div class="product-grid-card card-3d" data-id="4" data-category="beds" data-dimensions="200x180x110cm" data-material="Solid Oak" data-weight="80kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M50,100 L250,100 L250,150 L50,150 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M75,115 L225,115 L225,135 L75,135 Z' fill='%23A0522D'/><rect x='125' y='50' width='50' height='50' fill='%238B4513' stroke='%235D4037' stroke-width='2'/></svg>" alt="King Size Wooden Bed">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>King Size Wooden Bed</h3>
+                            <p>Sturdy frame with elegant headboard, designed for comfort and durability.</p>
+                            <div class="product-grid-price">$1,500.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 5 -->
+                    <div class="product-grid-card card-3d" data-id="5" data-category="shelves" data-dimensions="120x30x180cm" data-material="Pine" data-weight="15kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M75,50 L225,50 L225,175 L75,175 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M85,65 L215,65 L215,85 L85,85 Z' fill='%23A0522D'/><path d='M85,105 L215,105 L215,125 L85,125 Z' fill='%23A0522D'/><path d='M85,145 L215,145 L215,165 L85,165 Z' fill='%23A0522D'/></svg>" alt="Wooden Bookshelf">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>Wooden Bookshelf</h3>
+                            <p>Multi-tier shelving unit perfect for books, decor, and storage needs.</p>
+                            <div class="product-grid-price">$450.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Product 6 -->
+                    <div class="product-grid-card card-3d" data-id="6" data-category="tables" data-dimensions="120x60x75cm" data-material="Teak" data-weight="25kg">
+                        <div class="product-grid-image">
+                            <img src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='200' viewBox='0 0 300 200'><rect width='300' height='200' fill='%23DEB887'/><path d='M75,75 L225,75 L225,150 L75,150 Z' fill='%238B4513' stroke='%235D4037' stroke-width='2'/><path d='M90,90 L210,90 L210,135 L90,135 Z' fill='%23A0522D'/><circle cx='150' cy='112' r='5' fill='%23D2691E'/></svg>" alt="Coffee Table">
+                            <button class="favorite-btn"><i class="far fa-heart"></i></button>
+                            <input type="checkbox" class="compare-checkbox">
+                        </div>
+                        <div class="product-grid-info">
+                            <h3>Modern Coffee Table</h3>
+                            <p>Sleek design with storage compartment, perfect for living rooms.</p>
+                            <div class="product-grid-price">$600.00</div>
+                            <div class="product-actions">
+                                <button class="btn btn-sm order-now-btn">Order Now</button>
+                                <button class="btn btn-sm btn-outline view-details-btn">View Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison-section">
+            <div class="container">
+                <div class="comparison-container">
+                    <div class="comparison-header">
+                        <h2>Product Comparison</h2>
+                        <button class="btn btn-outline clear-comparison">Clear Comparison</button>
+                    </div>
+                    <div class="comparison-products">
+                        <!-- Comparison products will be inserted here by JavaScript -->
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="wood-bg">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Artisan Woodcraft</h3>
+                    <p>Creating timeless wooden furniture with passion and precision since 2005.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="products.html">Products</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Woodcraft Lane, Forest City</li>
+                        <li><i class="fas fa-phone"></i> (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@artisanwoodcraft.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Artisan Woodcraft. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Now Modal -->
+    <div class="modal" id="order-modal">
+        <div class="modal-content">
+            <span class="close-modal close-order-modal">&times;</span>
+            <h2 class="modal-title">Order <span id="modal-product-name">Product</span></h2>
+            <div class="order-summary">
+                <div class="summary-item">
+                    <span>Product Price:</span>
+                    <span id="modal-product-price">$0.00</span>
+                </div>
+                <div class="summary-item">
+                    <span>Delivery Cost:</span>
+                    <span id="delivery-cost">$0.00</span>
+                </div>
+                <div class="summary-item total">
+                    <span>Total Cost:</span>
+                    <span id="total-cost">$0.00</span>
+                </div>
+            </div>
+            <p class="delivery-time">Estimated delivery time: 2-3 weeks</p>
+            <p>To place your order, contact us via:</p>
+            <div class="social-order-buttons">
+                <button class="btn" onclick="orderViaWhatsApp(document.getElementById('modal-product-name').textContent, document.getElementById('total-cost').textContent)">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </button>
+                <button class="btn btn-outline" onclick="orderViaMessenger(document.getElementById('modal-product-name').textContent, document.getElementById('total-cost').textContent)">
+                    <i class="fab fa-facebook-messenger"></i> Messenger
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- View Details Modal -->
+    <div class="modal" id="details-modal">
+        <div class="modal-content">
+            <span class="close-modal close-details-modal">&times;</span>
+            <h2 class="modal-title" id="details-product-name">Product Details</h2>
+            <div id="product-images">
+                <!-- Product images will be inserted here -->
+            </div>
+            <div class="product-details">
+                <div class="detail-item">
+                    <span>Price:</span>
+                    <span id="details-product-price">$0.00</span>
+                </div>
+                <div class="detail-item">
+                    <span>Description:</span>
+                    <p id="details-product-description">Product description will appear here.</p>
+                </div>
+                <div class="detail-item">
+                    <span>Material:</span>
+                    <span>Solid Wood</span>
+                </div>
+                <div class="detail-item">
+                    <span>Dimensions:</span>
+                    <span>Customizable</span>
+                </div>
+            </div>
+            <button class="btn" id="details-order-btn">Order Now</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
